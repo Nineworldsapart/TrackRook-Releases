@@ -24,8 +24,8 @@ without one you can still open, play, edit and save your files.
 ## Installing
 
 Open the `.dmg` and drag **TrackRook** onto the **Applications** folder next to it. The app is signed and notarised
-by Apple, so it opens without a warning. The first time it records, macOS asks for permission to record your
-screen and system audio: TrackRook needs it to hear what your Mac plays (nothing is recorded from the screen).
+by Apple, so it opens without a warning. The first time it records, macOS asks whether TrackRook may record the
+audio your Mac plays (system audio only): allow it, or nothing can be recorded.
 
 ## Updating
 
